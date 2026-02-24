@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <h2>Faculty Dashboard</h2>
+
+        <section class="add-subject">
+            <h3>Add Elective Subject</h3>
+            <form id="subjectForm">
+                <input type="text" placeholder="Course" required>
+                <input type="text" placeholder="Semester" required>
+                <input type="text" placeholder="Subject Code" required>
+                <input type="text" placeholder="Subject Name" required>
+                <input type="number" placeholder="Propose Students" required>
+                <button type="button" onclick="addSubject()">Add Subject</button>
+            </form>
+        </section>
+
+        <section class="subject-list">
+            <h3>Available Subjects</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Course</th>
+                        <th>Semester</th>
+                        <th>Subject Code</th>
+                        <th>Subject Name</th>
+                        <th>Proposed Students</th>
+                    </tr>
+                </thead>
+                <tbody id="subjectsTable">
+                  
+                </tbody>
+            </table>
+        </section>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
